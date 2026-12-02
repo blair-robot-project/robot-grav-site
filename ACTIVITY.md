@@ -20,6 +20,23 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-02
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/01.home/06._about/text.md /srv/robot-grav-site/user/pages/01.home/06._about/text.md
+--- /srv/.activity-shadow/user/pages/01.home/06._about/text.md	2026-10-12 15:44:52.285429637 +0000
++++ /srv/robot-grav-site/user/pages/01.home/06._about/text.md	2026-12-01 06:03:47.652239573 +0000
+@@ -22,3 +22,4 @@
+ **May 25:** "[Blair Robotics Team Delivers Best-Ever Finish at World Championship](https://mocoshow.com/2026/05/25/blair-robotics-team-delivers-best-ever-finish-at-world-championship/)" (The MoCo Show)
+ 
+ **April 28:** "[The Blair Robot Project Heads to FIRST Championship Again After DMV Win](https://www.sourceofthespring.com/silver-spring-news/2912014/the-blair-robot-project-heads-to-first-championship-again-after-dmv-win/)" (Source of the Spring)
++ <a  id="videos" />
+\ No newline at end of file
+```
+
+
 ### 2026-11-25
 
 ```diff
