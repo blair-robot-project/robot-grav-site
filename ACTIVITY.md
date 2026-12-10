@@ -20,6 +20,25 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-10
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/02.about-us/17.HISTORY/news/02._news/text.md /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/news/02._news/text.md
+--- /srv/.activity-shadow/user/pages/02.about-us/17.HISTORY/news/02._news/text.md	2026-09-08 00:44:26.427407195 +0000
++++ /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/news/02._news/text.md	2026-12-09 23:03:16.625564754 +0000
+@@ -6,6 +6,7 @@
+ This page stores news about our team—events we participate in, articles published about us, and more.
+ 
+ ## 2026
++- **October 11:** [Blair Bunnybots](/bunnybots) 2026 team registration closed with a record high number of signups.
+ - **September 1:** Blair [Bunnybots](/bunnybots) 2026 [team](https://forms.gle/ZgA6n3mb3cDuFtPa7) and [volunteer registration](https://forms.gle/uoWRHr38MeXxNMQEA) are now open! 
+ - **August 27**: "[Blair Students Spent August Weekends Teaching Free STEM Classes](https://mocoshow.com/2026/08/27/blair-students-spent-august-weekends-teaching-free-stem-classes/)" (The MoCo Show) 
+ - **August 21**: "[Free STEM Classes Return for Sixth Year at Blair High School](https://www.sourceofthespring.com/silver-spring-news/2919547/free-stem-classes-return-for-sixth-year-at-blair-high-school/)" (Source of the Spring)
+```
+
+
 ### 2026-12-02
 
 ```diff
