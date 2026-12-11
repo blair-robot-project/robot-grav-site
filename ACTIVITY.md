@@ -20,6 +20,45 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-11
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/02._bunnybots-intro/text.md /srv/robot-grav-site/user/pages/04.bunnybots/02._bunnybots-intro/text.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/02._bunnybots-intro/text.md	2026-11-17 20:40:13.800249726 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/02._bunnybots-intro/text.md	2026-12-10 23:30:23.129496335 +0000
+@@ -9,4 +9,6 @@
+ 
+ With Blair Bunnybots, we aim to exemplify a culture of healthy competition, kindness, and cooperation. The event embodies the spirit of [Gracious Professionalism](https://ftc-docs.firstinspires.org/en/latest/gracious_professionalism/gp.html) while recognizing the value in teamwork and community. Perhaps most importantly, in demonstrating first-hand the excitement of competition robotics, Blair Bunnybots lights and fuels a lasting passion in participating youth so they keep coming back for more robotics and STEM learning. For convenience, we've also linked the Bunnybots 2026 Field CAD [here](https://cad.onshape.com/documents/64e1f8ff99a95de30b13de3e/w/7a690c89b0554ebadbc22750/e/97f11d9359e5b923c6e6faf5?configuration=default&renderMode=0&uiState=6afcbb9e51bc5500a84df590).
+ 
++**During lunch at Bunnybots, FIRST Ladies and Team 449 will be hosting a Women in STEM Luncheon, and we'd love for you and your team to join us! Anyone interested in gender inclusion in FIRST is welcome, and we especially encourage girls who are new to FIRST to come.**
++
+ See our 2025 Bunnybots page [here](/bunnybots/bunnybots-2025).
+\ No newline at end of file
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/04._register/icon-menu.md /srv/robot-grav-site/user/pages/04.bunnybots/04._register/icon-menu.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/04._register/icon-menu.md	2026-11-24 13:15:17.920103582 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/04._register/icon-menu.md	2026-12-10 17:33:34.714387258 +0000
+@@ -10,14 +10,12 @@
+ 
+ [plugin:youtube](https://youtu.be/tCpTTH4NrhY)
+ 
+-[2026 Game Manual v1.6](https://drive.google.com/file/d/18vs25FAnQrmLdQZEu21GJo7hQNtLvrer/view?classes=nounderline,button,btn-block&target=_blank)
++[2026 Game Manual v1.7](https://drive.google.com/file/d/1r_HY9eLEUrIDSGLgYQD7owvX8_Ee7C6g/view?classes=nounderline,button,btn-block&target=_blank)
+ <br>
+-[2026 Team Update 06](https://drive.google.com/file/d/1wVZ13opNwhvPpbEErcMymD2xEkXvDczO/view?classes=nounderline,button,btn-block&target=_blank)
++[2026 Team Update 07](https://drive.google.com/file/d/1FFxQX1_VRZ9cD33rvxU9r0wZHzUO1TdQ/view?classes=nounderline,button,btn-block&target=_blank)
+ <br>
+ [2026 Bunnybots Schedule](https://docs.google.com/document/d/1qHn4qSf-Ik0uNlEhJ2bSmxH2MPDTrJ7R2vjY6pwJIGk/edit?classes=nounderline,button,btn-block&target=_blank)
+ <br>
+-[Game Piece Order Form](https://forms.gle/4miZoLy79CAwimwt6?classes=nounderline,button,btn-block&target=_blank)
+-<br>
+ [The Bunnybots Alliance (TBA)](https://blair-robot-449.shinyapps.io/the_bunnybots_alliance/?classes=nounderline,button,btn-block&target=_blank)
+ <br>
+ 
+```
+
+
 ### 2026-12-10
 
 ```diff
