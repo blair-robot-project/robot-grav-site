@@ -20,6 +20,40 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-16
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/01.home/06._about/text.md /srv/robot-grav-site/user/pages/01.home/06._about/text.md
+--- /srv/.activity-shadow/user/pages/01.home/06._about/text.md	2026-12-01 06:03:47.652239573 +0000
++++ /srv/robot-grav-site/user/pages/01.home/06._about/text.md	2026-12-16 00:31:53.801245169 +0000
+@@ -9,9 +9,7 @@
+ 
+ *Visit our [News page](/about-us/history/news) to view all news.*
+ 
+-**October 11:** [Blair Bunnybots](/bunnybots) 2026 team registration closed with a record high number of signups. 
+-
+-**September 1:** [Blair Bunnybots](/bunnybots) 2026 [team](https://forms.gle/ZgA6n3mb3cDuFtPa7) and [volunteer registration](https://forms.gle/uoWRHr38MeXxNMQEA) are now open! 
++**December 12:** [Blair Bunnybots 2026](/bunnybots) was held at Montgomery Blair High School, [reaching a record-high 24 teams and over 500 participants](https://www.sourceofthespring.com/silver-spring-news/2923719/student-run-bunnybots-tournament-packs-blair-high-school-gym/)!
+ 
+ **August 27**: "[Blair Students Spent August Weekends Teaching Free STEM Classes](https://mocoshow.com/2026/08/27/blair-students-spent-august-weekends-teaching-free-stem-classes/)" (The MoCo Show)
+ 
+diff -ru /srv/.activity-shadow/user/pages/02.about-us/17.HISTORY/news/02._news/text.md /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/news/02._news/text.md
+--- /srv/.activity-shadow/user/pages/02.about-us/17.HISTORY/news/02._news/text.md	2026-12-09 23:03:16.625564754 +0000
++++ /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/news/02._news/text.md	2026-12-16 00:32:32.848891656 +0000
+@@ -6,6 +6,8 @@
+ This page stores news about our team—events we participate in, articles published about us, and more.
+ 
+ ## 2026
++
++- **December 12:** [Blair Bunnybots 2026](/bunnybots) was held at Montgomery Blair High School, [reaching a record-high 24 teams and over 500 participants](https://www.sourceofthespring.com/silver-spring-news/2923719/student-run-bunnybots-tournament-packs-blair-high-school-gym/)!
+ - **October 11:** [Blair Bunnybots](/bunnybots) 2026 team registration closed with a record high number of signups.
+ - **September 1:** Blair [Bunnybots](/bunnybots) 2026 [team](https://forms.gle/ZgA6n3mb3cDuFtPa7) and [volunteer registration](https://forms.gle/uoWRHr38MeXxNMQEA) are now open! 
+ - **August 27**: "[Blair Students Spent August Weekends Teaching Free STEM Classes](https://mocoshow.com/2026/08/27/blair-students-spent-august-weekends-teaching-free-stem-classes/)" (The MoCo Show) 
+```
+
+
 ### 2026-12-11
 
 ```diff
