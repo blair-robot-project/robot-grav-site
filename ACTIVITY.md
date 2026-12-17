@@ -20,6 +20,54 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-17
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/02._bunnybots-intro/text.md /srv/robot-grav-site/user/pages/04.bunnybots/02._bunnybots-intro/text.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/02._bunnybots-intro/text.md	2026-12-10 23:30:23.129496335 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/02._bunnybots-intro/text.md	2026-12-16 04:40:29.780745709 +0000
+@@ -9,6 +9,6 @@
+ 
+ With Blair Bunnybots, we aim to exemplify a culture of healthy competition, kindness, and cooperation. The event embodies the spirit of [Gracious Professionalism](https://ftc-docs.firstinspires.org/en/latest/gracious_professionalism/gp.html) while recognizing the value in teamwork and community. Perhaps most importantly, in demonstrating first-hand the excitement of competition robotics, Blair Bunnybots lights and fuels a lasting passion in participating youth so they keep coming back for more robotics and STEM learning. For convenience, we've also linked the Bunnybots 2026 Field CAD [here](https://cad.onshape.com/documents/64e1f8ff99a95de30b13de3e/w/7a690c89b0554ebadbc22750/e/97f11d9359e5b923c6e6faf5?configuration=default&renderMode=0&uiState=6afcbb9e51bc5500a84df590).
+ 
+-**During lunch at Bunnybots, FIRST Ladies and Team 449 will be hosting a Women in STEM Luncheon, and we'd love for you and your team to join us! Anyone interested in gender inclusion in FIRST is welcome, and we especially encourage girls who are new to FIRST to come.**
++**During lunch at 2026 Bunnybots, FIRST Ladies and Team 449 will be hosting a Women in STEM Luncheon, and we'd love for you and your team to join us! Anyone interested in gender inclusion in FIRST is welcome, and we especially encourage girls who are new to FIRST to come.**
+ 
+ See our 2025 Bunnybots page [here](/bunnybots/bunnybots-2025).
+\ No newline at end of file
+Only in /srv/robot-grav-site/user/pages/04.bunnybots: 03._bunnybots-videos
+Only in /srv/.activity-shadow/user/pages/04.bunnybots: 03._bunnybots_gallery
+Only in /srv/robot-grav-site/user/pages/04.bunnybots: 04._bunnybots_gallery
+Only in /srv/.activity-shadow/user/pages/04.bunnybots: 04._register
+Only in /srv/.activity-shadow/user/pages/04.bunnybots: 05._about-bunnybots
+Only in /srv/robot-grav-site/user/pages/04.bunnybots: 05._register
+Only in /srv/robot-grav-site/user/pages/04.bunnybots: 06._about-bunnybots
+Only in /srv/.activity-shadow/user/pages/04.bunnybots: 06.bunnybots-2025
+Only in /srv/robot-grav-site/user/pages/04.bunnybots: 07.bunnybots-2025
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/modular.md /srv/robot-grav-site/user/pages/04.bunnybots/modular.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/modular.md	2026-06-26 17:56:49.432182002 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/modular.md	2026-12-16 04:35:43.974223698 +0000
+@@ -3,13 +3,12 @@
+ content:
+     items: '@self.modular'
+ body_classes: 'modular title-h1h2 header-dark header-transparent'
+-menu: Bunnybots
++menu: 'Blair Bunnybots'
+ onpage_menu: '0'
+ underconstruction: false
+ published: true
+ metadata:
+-  description: 'Bunnybots, the off-season FIRST robotics tournament hosted by FRC Team 449, the Blair Robot Project, at Montgomery Blair High School.'
+-
++    description: 'Blair Bunnybots, the off-season FIRST robotics tournament hosted by FRC Team 449, the Blair Robot Project, at Montgomery Blair High School.'
+ ---
+ 
+ [//]: # (This page is just a container for the modules that make up the Bunnybot page)
+```
+
+
 ### 2026-12-16
 
 ```diff
