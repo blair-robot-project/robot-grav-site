@@ -20,6 +20,27 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-18
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/03.community/12.GBT/modular.md /srv/robot-grav-site/user/pages/03.community/12.GBT/modular.md
+--- /srv/.activity-shadow/user/pages/03.community/12.GBT/modular.md	2026-06-26 17:56:49.824197372 +0000
++++ /srv/robot-grav-site/user/pages/03.community/12.GBT/modular.md	2026-12-17 20:44:58.097301859 +0000
+@@ -8,7 +8,7 @@
+ onpage_menu: false
+ visible: false
+ metadata:
+-  description: 'Java programming for robotics with FRC Team 449, the Blair Robot Project — learning to code competition robots through our community classes.'
+-
++    description: 'Java programming for robotics with FRC Team 449, the Blair Robot Project — learning to code competition robots through our community classes.'
++published: false
+ ---
+ 
+```
+
+
 ### 2026-12-17
 
 ```diff
