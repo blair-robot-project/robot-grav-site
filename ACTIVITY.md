@@ -20,6 +20,52 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-19
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/01._top/hero.md /srv/robot-grav-site/user/pages/04.bunnybots/01._top/hero.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/01._top/hero.md	2026-08-11 20:12:00.143394590 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/01._top/hero.md	2026-12-18 04:53:12.575377290 +0000
+@@ -7,7 +7,4 @@
+ media_order: '_MG_5395.jpg, mg_5391.jpg, _MG_7505.jpg, image_2026-07-22_221759859.png, image_2026-07-22_222439532.png'
+ ---
+ 
+-# **Blair Bunnybots**
+-
+-
+-### Save the date! Bunnybots is on Saturday, December 12, 2026
+\ No newline at end of file
++# **Blair Bunnybots**
+\ No newline at end of file
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/02._bunnybots-intro/text.md /srv/robot-grav-site/user/pages/04.bunnybots/02._bunnybots-intro/text.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/02._bunnybots-intro/text.md	2026-12-16 04:40:29.780745709 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/02._bunnybots-intro/text.md	2026-12-18 19:53:02.495297018 +0000
+@@ -5,10 +5,14 @@
+ menu: 'Text: top'
+ ---
+ 
+-**Blair Bunnybots**, our annual off-season FRC-style event, is designed to welcome new members of teams into the _FIRST_ community and to help them develop their skills. The 3-month build season ends with a day of competition that allows new members to show off their work and have fun at an event just for them. The 2025-26 event — our seventh — drew 18 teams from across the Chesapeake region. 
++**Blair Bunnybots**, our annual off-season FRC-style event, is designed to welcome new members of teams into the _FIRST_ community and to help them develop their skills. The 3-month build season ends with a day of competition that allows new members to show off their work and have fun at an event just for them. The 2026 event — our eighth — drew 24 teams from the Chesapeake region and beyond. 
+ 
+-With Blair Bunnybots, we aim to exemplify a culture of healthy competition, kindness, and cooperation. The event embodies the spirit of [Gracious Professionalism](https://ftc-docs.firstinspires.org/en/latest/gracious_professionalism/gp.html) while recognizing the value in teamwork and community. Perhaps most importantly, in demonstrating first-hand the excitement of competition robotics, Blair Bunnybots lights and fuels a lasting passion in participating youth so they keep coming back for more robotics and STEM learning. For convenience, we've also linked the Bunnybots 2026 Field CAD [here](https://cad.onshape.com/documents/64e1f8ff99a95de30b13de3e/w/7a690c89b0554ebadbc22750/e/97f11d9359e5b923c6e6faf5?configuration=default&renderMode=0&uiState=6afcbb9e51bc5500a84df590).
++Inspired by [Team 1540](https://www.team1540.org/bunnybots) in Portland, Oregon, we developed our own Bunnybots to exemplify a culture of healthy competition, kindness, and cooperation. The event embodies the spirit of [Gracious Professionalism](https://ftc-docs.firstinspires.org/en/latest/gracious_professionalism/gp.html) while recognizing the value in teamwork and community. Perhaps most importantly, in demonstrating first-hand the excitement of competition robotics, Blair Bunnybots lights and fuels a lasting passion in participating youth so they keep coming back for more robotics and STEM learning. 
+ 
+-**During lunch at 2026 Bunnybots, FIRST Ladies and Team 449 will be hosting a Women in STEM Luncheon, and we'd love for you and your team to join us! Anyone interested in gender inclusion in FIRST is welcome, and we especially encourage girls who are new to FIRST to come.**
++Find the Bunnybots 2026 Field CAD [here](https://cad.onshape.com/documents/64e1f8ff99a95de30b13de3e/w/7a690c89b0554ebadbc22750/e/97f11d9359e5b923c6e6faf5?configuration=default&renderMode=0&uiState=6afcbb9e51bc5500a84df590).
+ 
+-See our 2025 Bunnybots page [here](/bunnybots/bunnybots-2025).
+\ No newline at end of file
++**UPDATE: Blair Bunnybots 2026 is in the books! Thank you to all the teams that participated and to all the volunteers who made it work! Congratulations to the winning alliance of Saxon Robotics, Saxon Sparks, and CyberUS!**
++
++And thank you to FIRST Ladies, who helped Team 449 host a [Women in STEM Luncheon](https://www.instagram.com/p/Dg3K_s-j4lG/?img_index=1) at the event.
++
++• See our 2025 Bunnybots page [here](/bunnybots/bunnybots-2025).
+\ No newline at end of file
+```
+
+
 ### 2026-12-18
 
 ```diff
