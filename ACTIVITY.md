@@ -20,6 +20,24 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-20
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/04.bunnybots/modular.md /srv/robot-grav-site/user/pages/04.bunnybots/modular.md
+--- /srv/.activity-shadow/user/pages/04.bunnybots/modular.md	2026-12-16 04:35:43.974223698 +0000
++++ /srv/robot-grav-site/user/pages/04.bunnybots/modular.md	2026-12-19 04:06:37.229921913 +0000
+@@ -1,5 +1,5 @@
+ ---
+-title: Bunnybots
++title: 'Blair Bunnybots'
+ content:
+     items: '@self.modular'
+ body_classes: 'modular title-h1h2 header-dark header-transparent'
+```
+
+
 ### 2026-12-19
 
 ```diff
