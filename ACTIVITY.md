@@ -20,6 +20,59 @@ Nights with no changes get no entry — this file only grows when something actu
 
 <!-- ACTIVITY-LOG:NEW-ENTRIES-BELOW -->
 
+### 2026-12-26
+
+```diff
+
+user/pages
+diff -ru /srv/.activity-shadow/user/pages/02.about-us/17.HISTORY/01.robots/02._robots/feature-images.md /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/01.robots/02._robots/feature-images.md
+--- /srv/.activity-shadow/user/pages/02.about-us/17.HISTORY/01.robots/02._robots/feature-images.md	2026-07-14 12:15:17.386858179 +0000
++++ /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/01.robots/02._robots/feature-images.md	2026-12-25 20:49:42.002827713 +0000
+@@ -6,6 +6,14 @@
+ class: small
+ features:
+     -
++        image: xylem.jpg
++        header: 'Xylem (Vet Bot)'
++        text: 'Blair Bunnybots 2026'
++    -
++        image: phloem.jpg
++        header: 'Phloem (Rookie Bot)'
++        text: 'Blair Bunnybots 2026'
++    -
+         image: tumbleweed.jpeg
+         header: Tumbleweed
+         text: 'FRC 2026'
+Only in /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/01.robots/02._robots: phloem.jpg
+Only in /srv/robot-grav-site/user/pages/02.about-us/17.HISTORY/01.robots/02._robots: xylem.jpg
+diff -ru /srv/.activity-shadow/user/pages/02.about-us/subteams/22._subteams-icon-menu/icon-menu.md /srv/robot-grav-site/user/pages/02.about-us/subteams/22._subteams-icon-menu/icon-menu.md
+--- /srv/.activity-shadow/user/pages/02.about-us/subteams/22._subteams-icon-menu/icon-menu.md	2026-11-12 03:07:00.446792414 +0000
++++ /srv/robot-grav-site/user/pages/02.about-us/subteams/22._subteams-icon-menu/icon-menu.md	2026-12-25 20:25:40.716546074 +0000
+@@ -18,11 +18,11 @@
+     -
+         icon: 'fa fa-microchip'
+         header: Electronics
+-        text: 'Coming soon!'
++        url: /about-us/subteams/electronics
+     -
+         icon: 'fa fa-briefcase'
+         header: Business
+-        text: 'Coming soon!'
++        url: /about-us/subteams/business
+ image_align: center
+ text_align: center
+ published: true
+Only in /srv/.activity-shadow/user/pages/02.about-us/subteams/23.mechanics: 01._data-science
+Only in /srv/.activity-shadow/user/pages/02.about-us/subteams/23.mechanics: 01._data-science-hero
+Only in /srv/robot-grav-site/user/pages/02.about-us/subteams/23.mechanics: 01._mechanics-gallery
+Only in /srv/robot-grav-site/user/pages/02.about-us/subteams/23.mechanics: 01._mechanics-hero
+Only in /srv/.activity-shadow/user/pages/02.about-us/subteams/23.mechanics: 02.historical-scouting
+Only in /srv/.activity-shadow/user/pages/02.about-us/subteams/23.mechanics: 03.current-scouting
+Only in /srv/robot-grav-site/user/pages/02.about-us/subteams: 24.electronics
+Only in /srv/robot-grav-site/user/pages/02.about-us/subteams: 25.business
+```
+
+
 ### 2026-12-20
 
 ```diff
